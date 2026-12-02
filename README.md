@@ -1,3 +1,5 @@
+<img width="512" height="520" alt="g2" src="https://github.com/user-attachments/assets/128f1e18-d652-4cae-8227-d0b97a30e097" />
+
 # 🔴 RED CUBE LAB
 
 > **Fighting nefarious tech from inside the machine.**
